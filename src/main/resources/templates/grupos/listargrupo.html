@@ -1,0 +1,43 @@
+
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org"
+	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+	layout:decorate="/plantilla/plantillaui">
+<head>
+<meta charset="utf-8">
+</head>
+
+<body>
+
+	<div layout:fragment="contenidopaginas">
+		<h5 class="card-title fw-semibold mb-4">Grupo Listarrrrdd</h5>
+
+		<table class="table">
+			<thead>
+				<tr>
+					<th scope="col">Codigo Grupo</th>
+					<th scope="col">Nombre</th>
+					<th scope="col">Descripcion</th>
+					<th scope="col">Estado</th>
+					<th></th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr th:each="indice: ${listargrupos}">
+					<td th:text="${indice.idGrupo}">
+					<td th:text="${indice.nombre}">
+					<td th:text="${indice.descripcion}">
+					<td th:text="${indice.estadoRegistro}">
+					<td><a class="btn btn-primary" title="Editar"><i
+							class="ti-pencil-alt"></i> </a></td>
+					<td><a class="btn btn-danger" title="Eliminar"><i
+							class="ti-trash"></i></a></td>
+
+				</tr>
+			</tbody>
+		</table>
+
+	</div>
+</body>
+
+</html>
